@@ -19,7 +19,7 @@ CSIE undergrad at National Cheng Kung University.
 - ⚡ [sysprog21/codetrial](https://github.com/sysprog21/codetrial) - accessibility fix for the shortcut hint[\[PR #225\]](https://github.com/sysprog21/codetrial/pull/225)
 
 ### Presentations
-- ⚡ SITCON 2026 - *從 0 手刻 CPU：浪漫的學習之旅* (closing talk, demoed live to Taiwan's Vice President)[\[1\]](https://sitcon.org/2026/agenda/58edff/)
+- ⚡ SITCON 2026 - *從 0 手刻 CPU：浪漫的學習之旅* (Students’ Information Technology Conference, 1,286 attendees, demoed live to Taiwan's Vice President)[\[1\]](https://sitcon.org/2026/agenda/58edff/)
 
 ### Teaching & Community
 - ⚡ General Coordinator, [SCIST](https://scist.org/) 5th term (Students' Community of Information in Southern Taiwan)
