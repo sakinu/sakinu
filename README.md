@@ -7,6 +7,7 @@ CSIE undergrad at National Cheng Kung University.
 ### Competitive Programming
 - ⚡ 2026 Asia Taiwan Online Programming Contest (TOPC) - Gold Award, rk.12
 - ⚡ 2026 NCPC 全國大專電腦軟體設計競賽 Finals - rk.12, rk.1 (South Region)
+- ⚡ 2026 ICPC Asia Jakarta Regional Contest - rk.16, top 12 university
 - ⚡ 2025 ICPC Taichung Regional - Bronze Award, rk.41
 - ⚡ 2026 CPE 大學程式能力檢定 - rk.4 of 2,738
 
